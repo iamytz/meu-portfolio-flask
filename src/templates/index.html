@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Minimalista</title>
+    <link rel="stylesheet" href="{{ url_for('bp_rotas.static', filename='css/style.css') }}">
+    </head>
+<body>
+    <div id="bg-interactive"></div>
+
+    <nav>
+        <div class="logo">PORTFÓLIO</div>
+        <div class="menu-container">
+            <button class="menu-btn" id="menuBtn">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="dropdown-menu" id="dropdownMenu">
+                <a href="#home">Home</a>
+                <a href="#stats">Impacto</a>
+                <a href="#projects">Projetos</a>
+                <a href="#contact">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="hero-content">
+            <span class="badge">Disponível para novos projetos</span>
+            <h1>Olá, eu sou <span class="highlight">Seu Nome</span></h1>
+            <p>Estrategista Digital • Desenvolvedor Full Stack • Designer</p>
+            <div class="cta-group">
+                <button class="btn-main">Ver Projetos</button>
+                <button class="btn-secondary">Contato</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="stats" class="stats-container">
+        <div class="stat-card">
+            <h2 class="counter" data-target="50">0</h2>
+            <p>Projetos</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="1200">0</h2>
+            <p>Horas de Código</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="15">0</h2>
+            <p>Clientes</p>
+        </div>
+    </section>
+    <script src="{{ url_for('bp_rotas.static', filename='js/index.js') }}" defer></script>
+</body>
+</html>
